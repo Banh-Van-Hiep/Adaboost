@@ -22,7 +22,7 @@ Trên Linux hoặc macOS, dùng `python3 -m venv .venv` rồi thay đường d�
 
 ## Tệp và nguồn
 
-- `main.py` chứa thuật toán và các thí nghiệm. Notebook chứa cùng mã tại thời điểm đóng gói.
+- `main.py` chứa thuật toán và các thí nghiệm.
 - `data/wdbc.data` và `data/wdbc.names` là dữ liệu và mô tả gốc của Wolberg, Street, Mangasarian và cộng sự, [UCI WDBC](https://doi.org/10.24432/C5DW2B), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Không sửa tệp gốc.
 - `results/slide25.csv` lưu trọng số dạng tử số trên 8. `split.csv` lưu chỉ số dòng từ 0. `history.csv` ghi đặc trưng từ 0, ngưỡng, nhãn bên trái, lỗi và trọng số cây. `metrics.csv` dùng thang 0–1. `f1.png` dùng phần trăm.
 - [Báo cáo và danh mục nguồn](REPORT.md) giải thích cách tái hiện ví dụ bài giảng, bản đầy đủ theo Freund và Schapire cùng cách đối chiếu scikit-learn.

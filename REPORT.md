@@ -74,8 +74,7 @@ Thứ tự các mô hình thay đổi theo số vòng. Tại 50 vòng, F1 của 
 
 ## 6. Kết luận và giới hạn
 
-Cách nhân đôi trọng số trong bài giảng tái hiện được các dãy trọng số đã cho và giúp giảm đáng kể số mẫu bỏ sót so với một cây đơn trên lần chia này. Ở vòng 100, bản đầy đủ nhận ra 40/42 mẫu M so với 39/42 của bản đơn giản. Chỉ một mẫu đã làm Accuracy thay đổi khoảng 0,88 điểm phần trăm. Thí nghiệm dùng một lần chia và xem nhiều mốc trên cùng tập kiểm thử, nên chưa đủ căn cứ kết luận bản nào luôn tốt hơn hay chọn số vòng tối ưu. Có thể dùng kiểm định chéo trên tập huấn luyện để chọn số vòng và đánh giá một lần trên tập kiểm thử độc lập.
-
+Cách nhân đôi trọng số trong bài giảng tái hiện được các dãy trọng số đã cho và giúp giảm đáng kể số mẫu bỏ sót so với một cây đơn trên lần chia này. Ở vòng 100, bản đầy đủ nhận ra 40/42 mẫu M so với 39/42 của bản đơn giản. Chỉ một mẫu đã làm Accuracy thay đổi khoảng 0,88 điểm phần trăm.
 Kết quả đầy đủ có trong [metrics.csv](results/metrics.csv) và [nhật ký hai bản tự cài](results/history.csv). Môi trường đã chạy gồm Python 3.12.16, NumPy 2.3.5, scikit-learn 1.8.0 và Matplotlib 3.10.8.
 
 ## 7. Tài liệu, dữ liệu và nguồn mã

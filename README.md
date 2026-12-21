@@ -6,7 +6,7 @@
 
 1. Tải tệp `AdaBoost.ipynb` về máy. Mở [Colab](https://colab.research.google.com/), chọn **File → Upload notebook**. Trên Kaggle, tạo notebook và chọn **File → Import Notebook**.
 2. Dùng CPU và chọn **Runtime → Run all** hoặc **Run All**. Notebook chứa bản nén dữ liệu UCI và mã nguồn, không yêu cầu gắn thêm dataset. Nếu thiếu thư viện, chạy ô lệnh cài đặt ghi ở đầu notebook rồi khởi động lại phiên.
-3. Kiểm tra ba dòng ví dụ trang 25, bảng 22 dòng kết quả và biểu đồ. Tải `ket_qua.zip` từ bảng Files của Colab hoặc thư mục working trên Kaggle. Tệp này chứa kết quả chạy lại. Khi thay phiên bản thư viện, cần đối chiếu số liệu với báo cáo.
+3. Kiểm tra ba dòng ví dụ trang 25, bảng 22 dòng kết quả và biểu đồ.
 
 ## Chạy bằng Python 3.12 trên Windows
 
